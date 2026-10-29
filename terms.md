@@ -5,7 +5,7 @@ permalink: /terms/
 
 # FocusBunny Terms of Use
 
-**Last updated 3 October 2026.**
+**Last updated 29 October 2026.**
 
 These terms are an agreement between you and Nattapon Aiemlaor ("we", "us")
 for the FocusBunny app. Apple's [Licensed Application End User License
@@ -20,8 +20,10 @@ allows.
   result.
 - Starting a focus session needs an internet connection. A session that has
   started can continue offline for a limited time.
-- **Guests** get one focus start per installation. After that, sign in for
-  one free start a day, or subscribe.
+- **Free starts.** Without Premium you get a number of free focus starts each
+  day; the app shows how many. Signed in, they are counted per account; as a
+  guest, per installation. A guest who signs in gets the account's own free
+  starts.
 - You are responsible for your Apple or Google sign-in. Do not misuse the
   service: no automated requests, interfering with the service, or getting
   around limits.
@@ -29,11 +31,15 @@ allows.
 ## FocusBunny Premium
 
 - Premium gives unlimited focus-session starts, still one timer at a time.
-  It is sold as an auto-renewing subscription through the App Store:
-  **monthly** or **yearly**. Prices are shown in the app, in your local
-  currency, before you buy.
+  It is sold through the App Store as an auto-renewing subscription,
+  **monthly** or **yearly**, or as **lifetime Premium**, a one-time purchase.
+  Prices are shown in the app, in your local currency, before you buy.
+- **Lifetime Premium** is a single payment that does not renew. "For life"
+  means for as long as we offer FocusBunny, on the Apple Account that bought
+  it. There is nothing to cancel. If we ever stop offering FocusBunny, we
+  will tell you in the app first.
 - **Payment and renewal.** Payment is charged to your Apple Account when you
-  confirm the purchase. The subscription renews automatically at the same
+  confirm the purchase. A subscription renews automatically at the same
   price for the same period unless you turn auto-renew off at least 24 hours
   before the end of the current period.
 - **Cancelling.** Manage or cancel in iPhone Settings → your name →
@@ -43,8 +49,9 @@ allows.
 - **Refunds** are handled by Apple under its policies
   (reportaproblem.apple.com). Nothing in these terms affects your statutory
   rights as a UK consumer.
-- A subscription belongs to one FocusBunny account. You can buy as a guest;
-  sign in to keep it on your other devices.
+- A purchase belongs to one FocusBunny account. You can buy as a guest; sign
+  in to keep it on your other devices. Family Sharing does not share
+  Premium.
 
 ## Carrots and pantry items
 

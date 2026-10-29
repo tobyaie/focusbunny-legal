@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # FocusBunny Privacy Policy
 
-**Last updated 3 October 2026.**
+**Last updated 29 October 2026.**
 
 FocusBunny is a study timer: you set a focus time and Bunny runs a marathon
 while you focus. This policy explains what the app collects, why, where it is
@@ -18,18 +18,49 @@ the data controller. Contact: ttoeynattapon@gmail.com.
 
 | Data | When | Why (lawful basis) |
 |---|---|---|
-| A random installation identifier and an anonymous account identifier | The first time you start a focus session | To give each installation its one guest start and run your timer (contract) |
-| Your device's time zone | When your account is created | To work out your daily free start (contract) |
+| A random installation identifier and an anonymous account identifier | The first time you start a focus session | To count each installation's free guest starts and run your timer (contract) |
+| Your device's time zone | When your account is created, and at an installation's first guest start | To work out your daily free starts (contract) |
 | Your focus sessions: start and end times, chosen duration and pace, pauses (including when you left the app or locked your iPhone), whether a phone call paused the timer, and the game result | While you use the timer | To run the timer, keep one timer per account, move a timer between your devices, and show your results (contract) |
+| Your completed runs: start and finish times, focus time, the game and its result | When a run finishes | To keep your focus log and Marathon progress with your account, so they come back on a new iPhone (contract) |
+| What you study: the subjects you name (a name and a colour) and the optional note you add to a run | Only if you name a subject or add a note | To show them in your own focus log, and nowhere else (contract). They are backed up with your focus log, so they come back on a new iPhone. |
 | Carrots and pantry items | When you earn, buy or use them | To keep your rewards across your devices (contract) |
 | Your Apple or Google sign-in: an account identifier and, if the provider shares them, your name and email (Apple may give a private relay address) | Only if you sign in | To keep your account, allowance and subscription across devices (contract) |
-| Subscription status from the App Store: product, renewal and expiry dates, and an Apple transaction identifier (never your payment details) | Only if you subscribe | To give you Premium and keep one subscription per account (contract) |
+| Premium purchases from the App Store: the product (a monthly or yearly subscription, or lifetime Premium), renewal and expiry dates for a subscription, and an Apple transaction identifier (never your payment details) | Only if you buy Premium | To give you Premium and keep each purchase on one account (contract) |
+| Your device's IP address, a random identifier for this installation of the app, and app details (app version, platform and the app update it runs) | Each time the app opens, when it checks for an app update | To deliver fixes to the app without a new App Store version (legitimate interests) |
 | Security and service records: sign-in times, request logs and error logs | While you use online features | To keep the service working and prevent misuse (legitimate interests) |
 
 **We do not collect:** phone numbers or the identity of callers, which other
 apps you use, your location, contacts, photos, or advertising identifiers.
 There is no advertising and no cross-app tracking. FocusBunny does not
 currently collect product analytics.
+
+**Counting starts.** We do count, from the timer records above, how many
+focus sessions are started each day and how often an account uses all of
+its free starts, as totals across all accounts, to decide how many free
+starts a day to offer. Nothing new is collected for this, and the totals
+never identify anyone (legitimate interests).
+
+**Reminders and breaks.** If you turn on Bunny's daily reminder, it is
+scheduled on your iPhone. A break, and the alert that tells you it is over,
+run on your iPhone too. Their settings stay on your iPhone and nothing about
+them is sent to us.
+
+**Share cards.** When you share a run, FocusBunny draws the card on your
+iPhone and hands it to iOS's share sheet. It goes only where you send it, and
+we never receive it. It shows Bunny, your focus time (unless you hide it),
+the date and your subjects' colours (their names only if you turn them on);
+never your name, email, account or notes. If you choose Save Image, iOS asks
+whether FocusBunny may add photos to your library; FocusBunny never reads
+your photos.
+
+**Medals, routes and the widget.** Bunny's medals, her race bib and the
+route she runs are worked out on your iPhone from the completed runs above;
+nothing new is collected for them, and they come back with your account like
+your focus log. If you add FocusBunny's widget to your Home Screen, the app
+gives it today's focus minutes, the last seven days and Bunny's marathon
+progress. These stay on your iPhone, in storage shared only between the app
+and its widget; nothing about the widget is sent to us. Signing out,
+switching accounts or deleting your account clears the widget's numbers.
 
 **Phone calls, locking and leaving the app.** To pause the timer during
 calls, the app uses iOS's CallKit observer on your device. It learns only
@@ -45,8 +76,12 @@ timer, not what you did or which app you opened.
   process sign-in data in the United States.
 - **Apple and Google** handle Sign in with Apple and Google sign-in, and
   Apple handles App Store purchases under their own privacy policies.
-- **RevenueCat, Inc.** (United States) processes App Store subscription
-  records for us.
+- **RevenueCat, Inc.** (United States) processes App Store purchase records
+  for us.
+- **Expo** (650 Industries, Inc., United States) delivers app updates. Each
+  time FocusBunny opens it asks Expo's servers whether an update is ready,
+  which sends your IP address, a random identifier for this installation of
+  the app and the app details above.
 
 Transfers outside the UK rely on the UK International Data Transfer
 Addendum or the providers' standard contractual clauses. We never sell your
@@ -54,18 +89,19 @@ data.
 
 ## How long we keep it
 
-- **Account, timer data, carrots and pantry:** until you delete your
-  account.
+- **Account, timer data, your focus log, carrots and pantry:** until you
+  delete your account. Your subjects and notes are kept with your focus log.
 - **Guest data that never signs in:** until 24 months after the last use.
 - **Service and security logs:** up to 30 days.
-- **Subscription records:** as long as the law requires for accounting.
+- **Purchase records:** as long as the law requires for accounting.
 
 ## Your choices and rights
 
 - **Delete your account** in the app: Settings → Account → Delete account.
-  This deletes your account, carrots, pantry and the timer records on our
-  servers, and revokes Sign in with Apple. Cancel any subscription separately
-  in iPhone Settings → your name → Subscriptions.
+  This deletes your account, carrots, pantry, focus log (with your subjects
+  and notes) and the timer records on our servers, and revokes Sign in with
+  Apple. Cancel any subscription separately in iPhone Settings → your name →
+  Subscriptions.
 - **Sign out** at any time. Your records stay with your account.
 - Under the UK GDPR you can ask to access, correct, delete or port your
   data, or object to or restrict its processing. Email ttoeynattapon@gmail.com. You
