@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FocusBunny – cosy study timer for exams, on iPhone</title>
+<meta name="description" content="FocusBunny is a cosy study timer for iPhone. Put your phone down, set a time, and Bunny runs a marathon while you study. Free on the App Store.">
+<link rel="canonical" href="https://tobyaie.github.io/focusbunny-legal/">
+<meta name="apple-itunes-app" content="app-id=6815858462">
+<meta name="theme-color" content="#FFF9F2">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FocusBunny">
+<meta property="og:title" content="FocusBunny – cosy study timer for exams">
+<meta property="og:description" content="Put your phone down, set a time, and Bunny runs a marathon while you study. Free on the App Store.">
+<meta property="og:url" content="https://tobyaie.github.io/focusbunny-legal/">
+<meta property="og:image" content="https://tobyaie.github.io/focusbunny-legal/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bunny walks along a meadow path with her school bag, saying: Small steps, big dreams.">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "FocusBunny",
+      "url": "https://tobyaie.github.io/focusbunny-legal/"
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "FocusBunny",
+      "description": "A cosy study timer for iPhone. Set a time, press Start, and Bunny runs a marathon while you study. Leaving the app pauses the run, so only real focus counts.",
+      "operatingSystem": "iOS",
+      "applicationCategory": "EducationalApplication",
+      "url": "https://tobyaie.github.io/focusbunny-legal/",
+      "installUrl": "https://apps.apple.com/app/id6815858462",
+      "image": "https://tobyaie.github.io/focusbunny-legal/assets/icon-180.png",
+      "screenshot": [
+        "https://tobyaie.github.io/focusbunny-legal/assets/shot-01@2x.jpg",
+        "https://tobyaie.github.io/focusbunny-legal/assets/shot-04@2x.jpg"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+    }
+  ]
+}
+</script>
+
+<style>
+  @font-face { font-family: "Nunito"; font-weight: 600; font-display: swap; src: url("assets/fonts/nunito-600.woff2") format("woff2"); }
+  @font-face { font-family: "Nunito"; font-weight: 800; font-display: swap; src: url("assets/fonts/nunito-800.woff2") format("woff2"); }
+
+  :root {
+    --plum: #351329;
+    --plum-soft: #5B3A52;
+    --text-2: #665568;
+    --pink: #E99AA5;
+    --pink-soft: #F7DDE1;
+    --cream: #FFF9F2;
+    --surface: #FFFCF8;
+    --peach: #F8E9DC;
+    --line: #E9DDE1;
+    --radius: 24px;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--plum);
+    font: 600 17px/1.55 "Nunito", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; border-radius: 8px; }
+  h1, h2, h3 { font-weight: 800; line-height: 1.15; margin: 0; text-wrap: balance; }
+  p { margin: 0; text-wrap: pretty; }
+
+  .wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+
+  /* Top bar */
+  .top { padding: 18px 0; }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; text-decoration: none; }
+  .brand img { width: 40px; height: 40px; border-radius: 10px; outline: 1px solid rgba(53, 19, 41, 0.08); outline-offset: -1px; }
+  .top nav { display: flex; gap: 20px; font-size: 15px; color: var(--text-2); }
+  .top nav a { text-decoration: none; }
+  .top nav a:hover { color: var(--plum); }
+
+  /* Hero */
+  .hero { padding: 28px 0 8px; text-align: center; }
+  .eyebrow {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    background: var(--pink-soft); color: var(--plum-soft); font-size: 14px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .hero h1 { font-size: clamp(34px, 6vw, 58px); margin: 18px auto 0; max-width: 16ch; }
+  .hero .lead { font-size: clamp(17px, 2.2vw, 20px); color: var(--text-2); margin: 16px auto 0; max-width: 34em; }
+  .cta { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 28px; }
+  .badge { display: inline-block; border-radius: 12px; transition: transform 160ms ease-out; }
+  .badge:hover { transform: translateY(-1px); }
+  .badge:active { transform: scale(0.97); }
+  .badge img { width: 180px; height: 60px; }
+  .cta small { color: var(--text-2); font-size: 14px; }
+
+  .banner { margin: 40px auto 0; }
+  .banner img {
+    width: 100%; border-radius: var(--radius);
+    outline: 1px solid rgba(53, 19, 41, 0.06); outline-offset: -1px;
+  }
+
+  /* Sections */
+  section { padding: 72px 0 0; }
+  .section-head { text-align: center; max-width: 40em; margin: 0 auto 32px; }
+  .section-head h2 { font-size: clamp(28px, 4vw, 40px); }
+  .section-head p { color: var(--text-2); margin-top: 10px; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; list-style: none; padding: 0; margin: 0; counter-reset: step; }
+  .steps li {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 24px; counter-increment: step;
+  }
+  .steps li::before {
+    content: counter(step); display: grid; place-items: center;
+    width: 36px; height: 36px; border-radius: 50%; background: var(--pink-soft);
+    font-weight: 800; margin-bottom: 14px; font-variant-numeric: tabular-nums;
+  }
+  .steps h3 { font-size: 20px; margin-bottom: 6px; }
+  .steps p { color: var(--text-2); }
+
+  .shots {
+    display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 1fr); gap: 16px;
+    overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 12px; margin: 32px -4px 0;
+    list-style: none; scrollbar-width: thin;
+  }
+  .shots li { scroll-snap-align: start; }
+  .shots img { width: 100%; border-radius: 18px; outline: 1px solid rgba(53, 19, 41, 0.08); outline-offset: -1px; }
+
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .feature { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .feature h3 { font-size: 19px; margin-bottom: 6px; }
+  .feature p { color: var(--text-2); }
+
+  .faq { max-width: 760px; margin: 0 auto; }
+  .faq details { border-bottom: 1px solid var(--line); padding: 18px 4px; }
+  .faq details:first-of-type { border-top: 1px solid var(--line); }
+  .faq summary {
+    cursor: pointer; font-weight: 800; font-size: 18px; list-style: none;
+    display: block; position: relative; padding-right: 36px;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: "+"; position: absolute; right: 4px; top: 50%; margin-top: -12px;
+    font-size: 24px; line-height: 24px; color: var(--plum-soft); transition: transform 160ms ease-out;
+  }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq details p { color: var(--text-2); margin-top: 10px; }
+
+  .closing {
+    margin-top: 72px; text-align: center; background: var(--peach);
+    border-radius: var(--radius); padding: 48px 24px;
+  }
+  .closing h2 { font-size: clamp(26px, 4vw, 36px); }
+  .closing p { color: var(--text-2); margin: 10px auto 0; max-width: 30em; }
+
+  footer { padding: 48px 0 calc(40px + env(safe-area-inset-bottom)); color: var(--text-2); font-size: 14px; text-align: center; }
+  footer nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px; font-size: 15px; }
+  footer p + p { margin-top: 6px; }
+
+  @media (max-width: 820px) {
+    .steps, .features { grid-template-columns: 1fr; }
+    .shots { grid-auto-columns: 62%; }
+    .top nav { display: none; }
+    section { padding-top: 56px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .badge, .faq summary::after { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <img src="assets/icon-96.png" alt="" width="40" height="40">
+      FocusBunny
+    </a>
+    <nav aria-label="Site">
+      <a href="#how-it-works">How it works</a>
+      <a href="#questions">Questions</a>
+      <a href="support/">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <span class="eyebrow">Study timer for iPhone</span>
+    <h1>The cosy study timer that keeps your phone down</h1>
+    <p class="lead">Exams coming? Set a time, press Start, and Bunny runs a marathon while you study. Leave the app and she stops, so only real focus counts.</p>
+    <div class="cta">
+      <a class="badge" href="https://apps.apple.com/app/id6815858462">
+        <img src="assets/app-store-badge.svg" alt="Download FocusBunny on the App Store" width="180" height="60">
+      </a>
+      <small>Free to download · Free focus starts every day · No ads</small>
+    </div>
+    <div class="banner">
+      <img src="assets/header-1600.jpg" srcset="assets/header-960.jpg 960w, assets/header-1600.jpg 1600w" sizes="(max-width: 1120px) calc(100vw - 40px), 1080px" width="1600" height="686" alt="Bunny walks along a meadow path with her school bag, saying: Small steps, big dreams.">
+    </div>
+  </div>
+
+  <section id="how-it-works">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>How FocusBunny works</h2>
+        <p>Every minute you focus adds up, day after day, until the exam.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Pick your focus time</h3>
+          <p>Choose 30 to 120 minutes on the Focus Time board in Bunny's room, or any time from 5 to 180.</p>
+        </li>
+        <li>
+          <h3>Bunny runs while you study</h3>
+          <p>Press Start and she heads out on her marathon. Every 4 minutes she reaches a checkpoint flag with carrots.</p>
+        </li>
+        <li>
+          <h3>Only real focus counts</h3>
+          <p>Leaving the app or locking your iPhone pauses the run. Calls pause it for free.</p>
+        </li>
+      </ol>
+      <ul class="shots" aria-label="Screenshots">
+        <li><img src="assets/shot-01.jpg" srcset="assets/shot-01.jpg 400w, assets/shot-01@2x.jpg 800w" sizes="(max-width: 820px) 62vw, 210px" width="400" height="865" alt="Bunny's room with the Focus Time board set to 30 minutes and the Start rug."></li>
+        <li><img src="assets/shot-02.jpg" srcset="assets/shot-02.jpg 400w, assets/shot-02@2x.jpg 800w" sizes="(max-width: 820px) 62vw, 210px" width="400" height="865" alt="The Focus Time board with presets from 30 to 120 minutes." loading="lazy"></li>
+        <li><img src="assets/shot-03.jpg" srcset="assets/shot-03.jpg 400w, assets/shot-03@2x.jpg 800w" sizes="(max-width: 820px) 62vw, 210px" width="400" height="865" alt="The Focus games sheet with a preview of Bunny's Marathon." loading="lazy"></li>
+        <li><img src="assets/shot-04.jpg" srcset="assets/shot-04.jpg 400w, assets/shot-04@2x.jpg 800w" sizes="(max-width: 820px) 62vw, 210px" width="400" height="865" alt="Bunny running her marathon through the meadow, with carrots at the next flag." loading="lazy"></li>
+        <li><img src="assets/shot-05.jpg" srcset="assets/shot-05.jpg 400w, assets/shot-05@2x.jpg 800w" sizes="(max-width: 820px) 62vw, 210px" width="400" height="865" alt="Bunny's pantry, where carrots buy treats for her next run." loading="lazy"></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Made for exam season</h2>
+        <p>A focus timer with a bunny who cheers you on, not one more app to scroll.</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <h3>Carrots, treats and outfits</h3>
+          <p>Finish a run and Bunny brings her carrots home. Spend them in her pantry on treats and in her wardrobe on outfits.</p>
+        </div>
+        <div class="feature">
+          <h3>Your focus log</h3>
+          <p>Every finished run goes into Bunny's logbook. Name what you're studying and see each subject.</p>
+        </div>
+        <div class="feature">
+          <h3>Medals and routes</h3>
+          <p>Every focus minute moves Bunny along a real marathon. Finish one and she hangs a medal on her trophy shelf.</p>
+        </div>
+        <div class="feature">
+          <h3>Breaks that feel earned</h3>
+          <p>Take a break after a run while Bunny naps in her loft, and share a card of your run.</p>
+        </div>
+        <div class="feature">
+          <h3>On your Home Screen</h3>
+          <p>Add the FocusBunny widget to your iPhone Home Screen to see today's focus minutes.</p>
+        </div>
+        <div class="feature">
+          <h3>No account needed</h3>
+          <p>Start as a guest. Sign in with Apple or Google only if you want your carrots and log on any iPhone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="questions">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Questions</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Is FocusBunny free?</summary>
+          <p>Yes. FocusBunny is free to download, with free focus starts every day and no account needed. FocusBunny Premium lets you start whenever you like. It is a monthly or yearly subscription, or a one-time lifetime purchase.</p>
+        </details>
+        <details>
+          <summary>Does FocusBunny block my other apps?</summary>
+          <p>No. Nothing is blocked. Leaving the app pauses Bunny's run, so the choice stays yours, and only real focus counts.</p>
+        </details>
+        <details>
+          <summary>Is FocusBunny on Android?</summary>
+          <p>FocusBunny is for iPhone, on the App Store.</p>
+        </details>
+        <details>
+          <summary>Does it work offline?</summary>
+          <p>Starting a focus session needs an internet connection. A session that is already running carries on offline.</p>
+        </details>
+        <details>
+          <summary>How do I get help?</summary>
+          <p>See <a href="support/">Support</a> for common questions and our email address.</p>
+        </details>
+      </div>
+
+      <div class="closing">
+        <h2>Small steps, big dreams</h2>
+        <p>Put your phone down and let Bunny run. Your study hours add up.</p>
+        <div class="cta">
+          <a class="badge" href="https://apps.apple.com/app/id6815858462">
+            <img src="assets/app-store-badge.svg" alt="Download FocusBunny on the App Store" width="180" height="60" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Legal">
+      <a href="privacy/">Privacy Policy</a>
+      <a href="terms/">Terms of Use</a>
+      <a href="support/">Support</a>
+    </nav>
+    <p>© 2026 FocusBunny</p>
+    <p>Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</p>
+  </div>
+</footer>
+
+</body>
+</html>
